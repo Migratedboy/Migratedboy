@@ -56,8 +56,8 @@ I'm **Yash**, a 16-year-old developer building **AI agents, MCP tooling, develop
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Migratedboy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Migratedboy&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Migratedboy&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=1800&hide_border=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Migratedboy&layout=compact&langs_count=6&theme=tokyonight&cache_seconds=1800&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
